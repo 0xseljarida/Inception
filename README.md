@@ -2,7 +2,7 @@
 
 <p align="center"><img src="assets/containers_kernel.png" alt="Container ship labeled Linux kernel" width="600"></p>
 
-Since “you have to know the past to understand the present”, I included the history behind these technologies (containers, Docker, MariaDB...). Reading it is optional, but it will help you make sense of things and make them suckless.
+Since “you have to know the past to understand the present”, I included the history behind these technologies (containers, Docker, MariaDB...). Reading it is optional, but it will help you make sense of things and make the learning suckless.
 
 ## Index
 
